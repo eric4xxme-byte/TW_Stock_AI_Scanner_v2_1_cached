@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02T10:05:54.139315+08:00",
+  "updated_at": "2026-12-02T11:12:42.021957+08:00",
   "status": "ok",
   "session_mode": "intraday",
-  "pool_count": 180,
-  "quote_raw_count": 169,
-  "live_count": 168,
+  "pool_count": 120,
+  "quote_raw_count": 113,
+  "live_count": 112,
   "journal_count": 22473,
   "sync": {
     "ok": true,
