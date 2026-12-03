@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T13:35:58+08:00",
+  "updated_at": "2026-12-03T15:56:12+08:00",
   "status": "ok",
-  "session_mode": "intraday",
+  "session_mode": "post_close",
   "workflow_version": "v2.24-live-intraday",
   "candidate_count": 39,
   "query_channel_count": 78,
