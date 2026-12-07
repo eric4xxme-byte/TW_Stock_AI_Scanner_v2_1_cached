@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-08T03:58:57.493708+08:00",
+  "updated_at": "2026-12-08T04:57:19.841309+08:00",
   "status": "ok",
   "session_mode": "night_context",
-  "pool_count": 120,
-  "quote_raw_count": 114,
-  "live_count": 113,
+  "pool_count": 180,
+  "quote_raw_count": 171,
+  "live_count": 170,
   "journal_count": 23322,
   "sync": {
     "ok": false,
-    "message": "batch 3/6 exception: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=45)",
-    "sent": 40
+    "message": "batch 2/6 exception: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=45)",
+    "sent": 20
   }
 }
