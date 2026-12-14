@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-14T23:22:43.860748+08:00",
+  "updated_at": "2026-12-15T05:50:27.908779+08:00",
   "status": "ok",
-  "session_mode": "night_context",
-  "pool_count": 120,
-  "quote_raw_count": 112,
-  "live_count": 111,
-  "journal_count": 24229,
+  "session_mode": "pre_open",
+  "pool_count": 33,
+  "quote_raw_count": 34,
+  "live_count": 33,
+  "journal_count": 24262,
   "sync": {
     "ok": true,
-    "inserted": 0,
-    "updated": 120,
+    "inserted": 33,
+    "updated": 87,
     "skipped": 0,
     "sent": 120,
     "message": "1/6 ok; 2/6 ok; 3/6 ok; 4/6 ok; 5/6 ok; 6/6 ok"
