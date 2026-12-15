@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:56:22.286314+08:00",
+  "updated_at": "2026-12-16T04:04:43.211083+08:00",
   "status": "ok",
   "session_mode": "night_context",
   "pool_count": 120,
@@ -8,8 +8,8 @@
   "journal_count": 24511,
   "sync": {
     "ok": true,
-    "inserted": 47,
-    "updated": 73,
+    "inserted": 13,
+    "updated": 107,
     "skipped": 0,
     "sent": 120,
     "message": "1/6 ok; 2/6 ok; 3/6 ok; 4/6 ok; 5/6 ok; 6/6 ok"
