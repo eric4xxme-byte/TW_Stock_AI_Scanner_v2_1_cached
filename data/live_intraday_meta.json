@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T08:50:13+08:00",
+  "updated_at": "2026-12-16T09:33:06+08:00",
   "status": "ok",
-  "session_mode": "pre_open",
+  "session_mode": "intraday",
   "workflow_version": "v2.24-live-intraday",
   "candidate_count": 38,
   "query_channel_count": 76,
   "quote_raw_count": 76,
   "valid_price_count": 38,
-  "trade_price_count": 38,
+  "trade_price_count": 3,
   "quote_failed_count": 0,
   "focus_codes": [
     "3441",
