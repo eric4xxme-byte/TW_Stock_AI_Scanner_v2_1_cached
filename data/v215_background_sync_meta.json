@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T01:26:55.521859+08:00",
+  "updated_at": "2026-12-17T02:14:23.519549+08:00",
   "status": "ok",
   "session_mode": "night_context",
-  "pool_count": 120,
-  "quote_raw_count": 116,
-  "live_count": 115,
+  "pool_count": 180,
+  "quote_raw_count": 170,
+  "live_count": 169,
   "journal_count": 24738,
   "sync": {
     "ok": true,
