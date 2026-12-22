@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22T01:06:13.284861+08:00",
+  "updated_at": "2026-12-22T15:12:15.612125+08:00",
   "status": "ok",
   "source_journal_exists": true,
-  "new_rows": 25266,
-  "total_rows": 25266,
-  "hot_rows": 1,
-  "avg_quality": 94.59,
+  "new_rows": 25284,
+  "total_rows": 25284,
+  "hot_rows": 0,
+  "avg_quality": 94.65,
   "output": "/home/runner/work/TW_Stock_AI_Scanner_v2_1_cached/TW_Stock_AI_Scanner_v2_1_cached/data/v231_limitup_precursor_features.csv"
 }
