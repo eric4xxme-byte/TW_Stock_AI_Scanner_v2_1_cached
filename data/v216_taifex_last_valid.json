@@ -22,20 +22,20 @@
     "label": "台指期近月",
     "ok": true,
     "source": "Yahoo WTX& direct page",
-    "price": 38177.0,
+    "price": 38309.0,
     "previous_close": 38926.0,
-    "change": 749.0,
-    "change_pct": 1.92,
-    "bid": 38174.0,
-    "ask": 38178.0,
+    "change": 617.0,
+    "change_pct": 1.59,
+    "bid": 38305.0,
+    "ask": 38310.0,
     "open": 38867.0,
     "high": 38896.0,
     "low": 38053.0,
-    "volume": 17589.0,
+    "volume": 24370.0,
     "source_url": "https://tw.stock.yahoo.com/future/WTX%26",
-    "updated_at": "2026-12-22 21:52",
+    "updated_at": "2026-12-22 23:14",
     "price_type": "live_or_last_close",
     "finmind_error": "HTTP 400: {'msg': 'Your level is register. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor', 'status': 400, 'token_tail': '...uFQw2NL0'}",
-    "cached_at": "2026-12-22 21:52:22"
+    "cached_at": "2026-12-22 23:14:48"
   }
 }
