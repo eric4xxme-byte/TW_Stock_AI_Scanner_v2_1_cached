@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T15:12:57.800262+08:00",
-  "session_mode": "post_close_verify",
-  "market_env_score": 79.5,
+  "updated_at": "2026-12-25T20:01:33.503713+08:00",
+  "session_mode": "night_context",
+  "market_env_score": 78.6,
   "market_label": "🟢 大盤偏多",
   "market_action": "可維持左側試單，但仍看停損距離。",
   "night_risk_score": 59.0,
@@ -10,16 +10,16 @@
   "breadth": {
     "ok": true,
     "source": "data/intraday_snapshot.csv",
-    "rows": 38,
-    "valid_pct_rows": 38,
-    "up_count": 26,
+    "rows": 37,
+    "valid_pct_rows": 37,
+    "up_count": 25,
     "down_count": 11,
     "flat_count": 1,
-    "up_ratio": 0.6842,
-    "avg_pct": 1.7095,
-    "median_pct": 2.21,
+    "up_ratio": 0.6757,
+    "avg_pct": 1.5257,
+    "median_pct": 2.25,
     "max_pct": 8.41,
-    "min_pct": -3.65
+    "min_pct": -9.13
   },
   "indices": {
     "TWII": {
@@ -75,7 +75,7 @@
       "price_type": "last_close",
       "cached": false,
       "source": "FinMind TaiwanFuturesDaily last close / settlement",
-      "updated_at": "2026-12-25 15:13:01",
+      "updated_at": "2026-12-25 20:01:38",
       "note": "休市/週末/即時源失敗時使用最近交易日收盤或結算價",
       "requested_data_id": "MTX"
     }
@@ -114,7 +114,7 @@
       "price_type": "last_close",
       "cached": false,
       "source": "FinMind TaiwanFuturesDaily last close / settlement",
-      "updated_at": "2026-12-25 15:13:01",
+      "updated_at": "2026-12-25 20:01:38",
       "note": "休市/週末/即時源失敗時使用最近交易日收盤或結算價",
       "requested_data_id": "MTX"
     },
