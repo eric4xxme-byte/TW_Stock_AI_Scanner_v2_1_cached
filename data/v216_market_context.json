@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:30:20.854398+08:00",
+  "updated_at": "2027-01-01T22:51:57.386704+08:00",
   "session_mode": "night_context",
   "market_env_score": 49.4,
   "market_label": "🟡 大盤震盪",
@@ -75,7 +75,7 @@
       "price_type": "last_close",
       "cached": false,
       "source": "FinMind TaiwanFuturesDaily last close / settlement",
-      "updated_at": "2027-01-01 21:30:25",
+      "updated_at": "2027-01-01 22:51:59",
       "note": "休市/週末/即時源失敗時使用最近交易日收盤或結算價",
       "requested_data_id": "MTX"
     }
@@ -114,7 +114,7 @@
       "price_type": "last_close",
       "cached": false,
       "source": "FinMind TaiwanFuturesDaily last close / settlement",
-      "updated_at": "2027-01-01 21:30:25",
+      "updated_at": "2027-01-01 22:51:59",
       "note": "休市/週末/即時源失敗時使用最近交易日收盤或結算價",
       "requested_data_id": "MTX"
     },
