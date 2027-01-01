@@ -12,30 +12,30 @@
     "price_type": "last_close",
     "cached": false,
     "source": "FinMind TaiwanFuturesDaily last close / settlement",
-    "updated_at": "2026-12-31 23:37:57",
+    "updated_at": "2027-01-01 21:30:25",
     "note": "休市/週末/即時源失敗時使用最近交易日收盤或結算價",
     "requested_data_id": "MTX",
-    "cached_at": "2026-12-31 23:37:57"
+    "cached_at": "2027-01-01 21:30:25"
   },
   "TXF": {
     "symbol": "WTX&",
     "label": "台指期近月",
     "ok": true,
     "source": "Yahoo WTX& direct page",
-    "price": 38523.0,
+    "price": 38366.0,
     "previous_close": 38875.0,
-    "change": 352.0,
-    "change_pct": 0.91,
-    "bid": 38520.0,
-    "ask": 38524.0,
+    "change": 509.0,
+    "change_pct": 1.31,
+    "bid": 38337.0,
+    "ask": 38368.0,
     "open": 38780.0,
     "high": 39041.0,
-    "low": 38521.0,
-    "volume": 16592.0,
+    "low": 38065.0,
+    "volume": 25859.0,
     "source_url": "https://tw.stock.yahoo.com/future/WTX%26",
-    "updated_at": "2026-12-31 23:37",
+    "updated_at": "2027-01-01 05:00",
     "price_type": "live_or_last_close",
     "finmind_error": "HTTP 400: {'msg': 'Your level is register. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor', 'status': 400, 'token_tail': '...uFQw2NL0'}",
-    "cached_at": "2026-12-31 23:37:57"
+    "cached_at": "2027-01-01 21:30:25"
   }
 }
